@@ -5,3 +5,4 @@ scipy
 seaborn
 ipython
 jupyter
+CoolProp==8.2.0
